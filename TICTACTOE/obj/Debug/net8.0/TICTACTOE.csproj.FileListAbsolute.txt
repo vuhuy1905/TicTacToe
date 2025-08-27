@@ -1,0 +1,14 @@
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.AssemblyInfoInputs.cache
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.AssemblyInfo.cs
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.csproj.CoreCompileInputs.cache
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\bin\Debug\net8.0\TICTACTOE.exe
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\bin\Debug\net8.0\TICTACTOE.deps.json
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\bin\Debug\net8.0\TICTACTOE.runtimeconfig.json
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\bin\Debug\net8.0\TICTACTOE.dll
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\bin\Debug\net8.0\TICTACTOE.pdb
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.dll
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\refint\TICTACTOE.dll
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.pdb
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\TICTACTOE.genruntimeconfig.cache
+C:\Users\Huy\Desktop\TICTACTOE\TICTACTOE\obj\Debug\net8.0\ref\TICTACTOE.dll
